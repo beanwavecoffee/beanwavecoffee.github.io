@@ -303,6 +303,12 @@
   .footer-legal p{margin:0}
   .footer-legal a{color:var(--ink); text-decoration:none}
   .copyright{margin-top:14px !important; font-size:12px; color:var(--muted-2)}
+  /* ── 추출 영상 ── */
+  .brew-film{margin:0 0 clamp(26px,4vw,44px); max-width:760px}
+  .brew-video{width:100%; height:auto; display:block; border-radius:3px; background:#1E2F27}
+  .brew-film figcaption{margin-top:11px; font-size:12.5px; color:var(--muted-2);
+    font-family:"Montserrat","Noto Sans KR",sans-serif; letter-spacing:.04em}
+
   /* ── 기록 · 2019 ── */
   .record{background:var(--green-deep); color:#F3EDDF; border-top:1px solid var(--line)}
   .record .sec-head{color:rgba(243,237,223,.62)}
@@ -846,6 +852,13 @@
       <p class="sec-head"><span class="sec-no">05</span><span class="sec-rule" aria-hidden="true"></span><span class="sec-kicker">내리는 법 · Brew Guide</span></p>
       <h2 class="sec-title" id="brew-title">한 잔의 기준을<br>그대로 옮겼습니다</h2>
       <p class="sec-lead">좋은 원두라도 추출이 어긋나면 맛은 달라집니다. 빈웨이브가 매장에서 지키는 숫자를 그대로 옮겼습니다. 집에서 한 잔을 내릴 때의 시작점으로 삼아 보세요.</p>
+
+      <figure class="brew-film">
+        <video class="brew-video" src="media/espresso.mp4" poster="media/espresso-poster.jpg"
+               width="760" height="570" autoplay muted loop playsinline preload="none"
+               aria-label="빈웨이브 매장에서 빈쇼콜라를 추출하는 모습"></video>
+        <figcaption>매장의 추출. 18g을 93℃에서 1:2로, 30초 전후.</figcaption>
+      </figure>
 
       <div class="brew-grid">
         <article class="brew-card" aria-labelledby="brew-v60-title">
