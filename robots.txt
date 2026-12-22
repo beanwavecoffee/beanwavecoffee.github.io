@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://beanwavecoffee.github.io/sitemap.xml
+Sitemap: https://beanwave.kr/sitemap.xml
