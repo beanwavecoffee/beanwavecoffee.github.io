@@ -1,0 +1,18 @@
+# 빈웨이브 커피 (BEANWAVE COFFEE ROASTERS)
+
+> 부산 강서구 명지오션시티의 로스터리 카페. 10년 넘게 직접 로스팅하며, 커피 본연의 가치를 연구합니다. 매장 '빈웨이브 커피랩'에서 원두와 드립백을 만나고 시음할 수 있으며, 스마트스토어에서 전국으로 판매합니다.
+
+- 홈페이지: https://beanwavecoffee.github.io/
+- 스마트스토어: https://smartstore.naver.com/beanwave
+- 인스타그램: https://www.instagram.com/beanwave.coffee/
+- 네이버 플레이스: https://naver.me/5R47CVwJ
+- 주소: 부산광역시 강서구 명지오션시티10로 114, 114동 1층 B110호
+- 영업시간: 화–토 10:00–15:00 (일·월 휴무)
+- 전화: 051-203-6777
+
+## 주요 내용
+- 로스팅: 소량씩 자주 볶고, 볶은 날짜를 표기합니다.
+- 원두: 빈쇼콜라, 과테말라 안티구아, 에티오피아 내추럴, 디카페인 안티구아 등.
+- 맛 분류: COFFEE COLOR MAP — 베리·시트러스·티 라이크·초콜릿·와이니 다섯 색으로 향미 계열을 보여 줍니다.
+- 드립백: 매장 및 스마트스토어 판매.
+- FAQ: https://beanwavecoffee.github.io/#faq
