@@ -16,3 +16,4 @@
 - 맛 분류: COFFEE COLOR MAP — 베리·시트러스·티 라이크·초콜릿·와이니 다섯 색으로 향미 계열을 보여 줍니다.
 - 드립백: 매장 및 스마트스토어 판매.
 - FAQ: https://beanwavecoffee.github.io/#faq
+- 로스터의 말(스토리): https://beanwavecoffee.github.io/story/
