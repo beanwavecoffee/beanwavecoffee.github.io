@@ -145,6 +145,11 @@
   .story-grid{display:grid; grid-template-columns:4.3fr 5.7fr; gap:clamp(32px, 5.5vw, 80px); align-items:start}
   .story-grid .sec-title{margin-bottom:20px}
   .story-lead{font-size:clamp(17px, 1.8vw, 19.5px); line-height:1.82; color:var(--muted); margin:0}
+  .story-cupping{margin:34px 0 0; max-width:330px}
+  .story-cupping img{width:100%; height:auto; display:block; border-radius:3px}
+  .story-cupping figcaption{margin-top:12px; font-size:13px; line-height:1.7; color:var(--muted)}
+  .story-cupping figcaption strong{display:block; margin-bottom:3px; font-weight:600; color:var(--ink); font-size:13.5px}
+  @media(max-width:860px){.story-cupping{max-width:100%}}
   .story-body p{font-size:16.5px; line-height:1.95; margin:0 0 22px; color:#302D27}
   .story-body p:last-child{margin-bottom:0}
   .story-body blockquote{margin:36px 0 36px; padding:2px 0 2px 24px; border-left:2px solid var(--green);
@@ -629,6 +634,11 @@
       <p class="sec-head"><span class="sec-no">01</span><span class="sec-rule" aria-hidden="true"></span><span class="sec-kicker">로스터의 말 · From the Roaster</span></p>
       <h2 class="sec-title" id="story-title">볶은 다음 날,<br>한 잔으로 확인했습니다</h2>
       <p class="story-lead">빈웨이브 커피는 부산에서 10년을 원두와 함께한 로스터리입니다.</p>
+      <figure class="story-cupping">
+        <img src="img/cupping-park.jpg" alt="빈웨이브 커피 대표 박순연이 커핑 테이블에서 컵을 확인하는 모습"
+             width="475" height="922" loading="lazy">
+        <figcaption><strong>빈웨이브 커피 대표 박순연</strong>매주 컵을 띄워, 볶은 원두가 잔에서 어떻게 돌아오는지 확인합니다.</figcaption>
+      </figure>
     </div>
     <div class="story-body">
       <p>처음엔 잘 볶았다고 여긴 원두가 잔에서 다른 맛으로 돌아오곤 했습니다. 그래서 볶은 다음 날 한 잔, 일주일 뒤 다시 한 잔을 내려 마시며 확인했습니다. 그렇게 10년, 바라는 것은 하나였습니다. 잘 익은 원두로 한 잔을 온전하게 내리는 것.</p>
