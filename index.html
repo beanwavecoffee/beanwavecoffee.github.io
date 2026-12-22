@@ -303,6 +303,41 @@
   .footer-legal p{margin:0}
   .footer-legal a{color:var(--ink); text-decoration:none}
   .copyright{margin-top:14px !important; font-size:12px; color:var(--muted-2)}
+  /* ── 기록 · 2019 ── */
+  .record{background:var(--green-deep); color:#F3EDDF; border-top:1px solid var(--line)}
+  .record .sec-head{color:rgba(243,237,223,.62)}
+  .record .sec-no{color:#C9A87C}
+  .record .sec-rule{background:rgba(243,237,223,.28)}
+  .record-grid{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+    gap:clamp(28px,4vw,64px); align-items:center}
+  .record-photo{margin:0}
+  .record-photo img{width:100%; height:auto; display:block;
+    filter:grayscale(1) contrast(1.04); border-radius:2px}
+  .record-photo figcaption{margin-top:12px; font-size:12px;
+    font-family:"Montserrat",sans-serif; letter-spacing:.1em; color:rgba(243,237,223,.55)}
+  .record .sec-title{color:#FBF8EF; font-family:"Noto Serif KR",serif;
+    font-weight:600; font-size:clamp(24px,3.1vw,34px); line-height:1.45; margin:.5em 0 .8em}
+  .record-body p{color:rgba(243,237,223,.86); font-size:15.5px; line-height:1.95}
+  .record-body blockquote{margin:26px 0 0; padding:0 0 0 18px;
+    border-left:2px solid #C9A87C; font-family:"Noto Serif KR",serif;
+    font-size:16.5px; line-height:1.75; color:#F3EDDF}
+  @media (max-width:800px){
+    .record-grid{grid-template-columns:1fr; gap:28px}
+  }
+
+  /* ── 로스터 노트 ── */
+  .notes{background:var(--cream); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .note-recent{list-style:none; margin:22px 0 0; padding:0; max-width:760px}
+  .note-recent li{border-top:1px solid var(--line)}
+  .note-recent a{display:flex; gap:18px; align-items:baseline; padding:15px 2px;
+    text-decoration:none; color:var(--ink)}
+  .note-recent a:hover .n-title{text-decoration:underline; text-underline-offset:4px}
+  .note-recent .n-date{flex:0 0 92px; font-family:"Montserrat",sans-serif; font-size:12px;
+    letter-spacing:.1em; color:var(--muted-2)}
+  .note-recent .n-title{font-family:"Noto Serif KR",serif; font-size:16.5px; line-height:1.5}
+  .note-more{margin:20px 0 0; font-size:13.5px}
+  .note-more a{color:var(--green); text-decoration:none}
+  .note-more a:hover{text-decoration:underline; text-underline-offset:3px}
 
   /* ── 반응형 ── */
   @media(max-width:960px){
@@ -640,6 +675,24 @@
     </div>
   </section>
 
+  <!-- 기록 · 2019 (수상 사진) -->
+  <section class="section record" id="record" aria-labelledby="record-title">
+    <div class="container record-grid">
+      <figure class="record-photo">
+        <img src="img/award-2019.jpg" alt="2019 커퍼스 챔피언십 시상식에서 상을 받는 빈웨이브 로스터 권달호"
+             width="1440" height="800" loading="lazy">
+        <figcaption>2019 · 제11회 커퍼스 챔피언십 시상식</figcaption>
+      </figure>
+      <div class="record-body">
+        <p class="sec-head"><span class="sec-no">ARCHIVE</span><span class="sec-rule" aria-hidden="true"></span><span class="sec-kicker">2019 · 로스팅 부문</span></p>
+        <h2 class="sec-title" id="record-title">상보다 오래 남은 것은,<br>그날의 물음</h2>
+        <p>2019년 킨텍스 카페&amp;베이커리페어에서 열린 제11회 커퍼스 챔피언십 로스팅 부문에서 2위를 했습니다. 상을 받으러 간 자리는 아니었습니다. 내가 볶은 원두가 어느 자리에 있는지 확인하고 싶었고, 같은 자리에서 다른 로스터의 컵을 마시면 제 로스팅에 없던 것이 보일 것 같았습니다.</p>
+        <p>돌아온 뒤 바꾼 것은 하나였습니다. 그날의 향과 온도, 다음 날 잔에서 돌아온 맛을 적어 두는 일. 그 기록이 10년을 이어 온 방식입니다.</p>
+        <blockquote>상을 목적하지 않았고,<br>확인하고 싶은 마음만 가지고 갔습니다.</blockquote>
+      </div>
+    </div>
+  </section>
+
   <!-- 03 맛의 색 -->
   <section class="section" id="flavor" aria-labelledby="flavor-title">
     <div class="container">
@@ -869,6 +922,19 @@
         </dl>
       </div>
     </div>
+  </section>
+
+  <!-- 로스터 노트 (build_notes.py가 채웁니다) -->
+  <section class="section notes" id="notes" aria-labelledby="notes-title" hidden>
+    <!-- NOTES:START -->
+      <div class="container">
+        <h2 class="sec-title">로스터 노트</h2>
+        <ul class="note-recent">
+        <li><a href="/story/note/2026-12-24/"><span class="n-date">2026.12.24</span><span class="n-title">오늘 아침 첫 배치, 쿨링이 늦게 멈췄다</span></a></li>
+        </ul>
+        <p class="note-more"><a href="/story/note/">노트 전체 보기 →</a></p>
+      </div>
+    <!-- NOTES:END -->
   </section>
 
   <section class="section faq" id="faq" aria-labelledby="faq-title">
