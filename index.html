@@ -357,6 +357,12 @@
   .faq-list summary::after{content:"+";color:#55907A;font-weight:400}
   .faq-list details[open] summary::after{content:"–"}
   .faq-list details p{margin:12px 0 2px;font-size:15px;line-height:1.7;color:rgba(41,62,53,.82)}
+
+  .price-list{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;display:grid;gap:6px}
+  .price-list .row{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:rgba(41,62,53,.78)}
+  .price-list .row b{font-weight:600;color:var(--ink)}
+  .price-list .row .won{font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+  .price-note{margin-top:8px;font-size:12px;color:rgba(41,62,53,.5)}
 </style>
 
 <!-- 구조화 데이터: CafeOrCoffeeShop / LocalBusiness + 대표 원두 Product -->
@@ -700,6 +706,13 @@
             <dt>어울리는 쪽</dt><dd>아메리카노 · 빈라떼</dd>
             <dt>용량</dt><dd>200g · 500g · 1kg</dd>
           </dl>
+          <!-- 가격 구조: 값 확정 후 hidden 제거하고 각 .won 안에 금액 입력 -->
+          <div class="price-list" hidden aria-label="용량별 가격">
+            <div class="row"><span>200g</span><span class="won">—</span></div>
+            <div class="row"><span>500g</span><span class="won">—</span></div>
+            <div class="row"><span>1kg</span><span class="won">—</span></div>
+            <p class="price-note">표기 가격은 매장·스마트스토어와 같습니다. 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
+          </div>
           <p class="fine" style="margin-top:16px">여기서 ‘초콜릿’은 첨가물이 아니라 원두에서 느껴지는 향미를 가리킵니다.</p>
         </div>
       </article>
@@ -717,6 +730,13 @@
             <dt>어울리는 쪽</dt><dd>아메리카노 · 드립백</dd>
             <dt>용량</dt><dd>200g · 500g · 1kg</dd>
           </dl>
+          <!-- 가격 구조: 값 확정 후 hidden 제거하고 각 .won 안에 금액 입력 -->
+          <div class="price-list" hidden aria-label="용량별 가격">
+            <div class="row"><span>200g</span><span class="won">—</span></div>
+            <div class="row"><span>500g</span><span class="won">—</span></div>
+            <div class="row"><span>1kg</span><span class="won">—</span></div>
+            <p class="price-note">표기 가격은 매장·스마트스토어와 같습니다. 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
+          </div>
         </article>
 
         <article class="bean-card" style="--flavor:#C8514D" aria-labelledby="bean-ethiopia-title">
@@ -731,6 +751,13 @@
             <dt>어울리는 쪽</dt><dd>필터커피 · 플랫화이트</dd>
             <dt>용량</dt><dd>200g · 500g · 1kg</dd>
           </dl>
+          <!-- 가격 구조: 값 확정 후 hidden 제거하고 각 .won 안에 금액 입력 -->
+          <div class="price-list" hidden aria-label="용량별 가격">
+            <div class="row"><span>200g</span><span class="won">—</span></div>
+            <div class="row"><span>500g</span><span class="won">—</span></div>
+            <div class="row"><span>1kg</span><span class="won">—</span></div>
+            <p class="price-note">표기 가격은 매장·스마트스토어와 같습니다. 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
+          </div>
         </article>
 
         <article class="bean-card" style="--flavor:#B47B46" aria-labelledby="bean-decaf-title">
@@ -745,6 +772,11 @@
             <dt>어울리는 쪽</dt><dd>늦은 시간의 한 잔</dd>
             <dt>용량</dt><dd>200g</dd>
           </dl>
+          <!-- 가격 구조: 값 확정 후 hidden 제거하고 각 .won 안에 금액 입력 -->
+          <div class="price-list" hidden aria-label="용량별 가격">
+            <div class="row"><span>200g</span><span class="won">—</span></div>
+            <p class="price-note">표기 가격은 매장·스마트스토어와 같습니다. 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
+          </div>
         </article>
       </div>
 
