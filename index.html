@@ -314,27 +314,19 @@
   .brew-film figcaption{margin-top:11px; font-size:12.5px; color:var(--muted-2);
     font-family:"Montserrat","Noto Sans KR",sans-serif; letter-spacing:.04em}
 
-  /* ── 기록 · 2019 ── */
-  .record{background:var(--green-deep); color:#F3EDDF; border-top:1px solid var(--line)}
-  .record .sec-head{color:rgba(243,237,223,.62)}
-  .record .sec-no{color:#C9A87C}
-  .record .sec-rule{background:rgba(243,237,223,.28)}
-  .record-grid{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
-    gap:clamp(28px,4vw,64px); align-items:center}
-  .record-photo{margin:0}
-  .record-photo img{width:100%; height:auto; display:block;
-    filter:grayscale(1) contrast(1.04); border-radius:2px}
-  .record-photo figcaption{margin-top:12px; font-size:12px;
-    font-family:"Montserrat",sans-serif; letter-spacing:.1em; color:rgba(243,237,223,.55)}
-  .record .sec-title{color:#FBF8EF; font-family:"Noto Serif KR",serif;
-    font-weight:600; font-size:clamp(24px,3.1vw,34px); line-height:1.45; margin:.5em 0 .8em}
-  .record-body p{color:rgba(243,237,223,.86); font-size:15.5px; line-height:1.95}
-  .record-body blockquote{margin:26px 0 0; padding:0 0 0 18px;
-    border-left:2px solid #C9A87C; font-family:"Noto Serif KR",serif;
-    font-size:16.5px; line-height:1.75; color:#F3EDDF}
-  @media (max-width:800px){
-    .record-grid{grid-template-columns:1fr; gap:28px}
-  }
+  /* ── 기록 · 2019 (저널) ── */
+  .record{background:#F6F1E5; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .record-wrap{max-width:860px}
+  .journal-head{display:flex; justify-content:space-between; align-items:baseline; gap:16px;
+    flex-wrap:wrap; font-family:"Montserrat",sans-serif; font-size:11px; letter-spacing:.17em;
+    color:var(--muted-2); padding-bottom:14px; border-bottom:1px solid var(--line)}
+  .record-photo{margin:26px 0 0}
+  .record-photo img{width:100%; height:auto; display:block; filter:grayscale(1); border-radius:2px}
+  .record-meta{margin:16px 0 0}
+  .record-meta p{margin:0; font-size:13.5px; line-height:1.75; color:var(--muted)}
+  .record-line{margin:26px 0 0; font-family:"Noto Serif KR",serif; font-weight:600;
+    font-size:clamp(21px,2.9vw,30px); line-height:1.5; color:var(--ink); letter-spacing:-.01em}
+  .record-note{margin:18px 0 0; font-size:15px; line-height:1.95; color:#3A362E}
 
   /* ── 로스터 노트 ── */
   .notes{background:var(--cream); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
@@ -673,6 +665,13 @@
         </article>
       </div>
 
+      <figure class="brew-film cooling-film">
+        <video class="brew-video" src="media/cooling.mp4" poster="media/cooling-poster.jpg"
+               width="900" height="506" autoplay muted loop playsinline preload="none"
+               aria-label="로스팅을 마친 원두를 쿨링 트레이에서 식히는 모습"></video>
+        <figcaption>볶기를 마친 원두를 쿨링 트레이에서 식힙니다. 식는 동안에도 향이 조금씩 달라집니다.</figcaption>
+      </figure>
+
       <div class="roast-motto">
         <strong>“잘 익혀 맛있는 커피.”</strong>
         <p>추출 시간을 길게 하거나 짧게 해도 농도와 인상이 달라질 뿐, 맛의 바탕은 로스팅에서 정해집니다. 그래서 빈웨이브는 원두를 잘 익히는 일에 가장 많은 시간을 씁니다.</p>
@@ -691,21 +690,23 @@
     </div>
   </section>
 
-  <!-- 기록 · 2019 (수상 사진) -->
+  <!-- 기록 · 2019 (수상 사진 · 빈웨이브 커피 저널) -->
   <section class="section record" id="record" aria-labelledby="record-title">
-    <div class="container record-grid">
-      <figure class="record-photo">
-        <img src="img/award-2019.jpg" alt="2019 커퍼스 챔피언십 시상식에서 상을 받는 빈웨이브 로스터 권달호"
-             width="1440" height="800" loading="lazy">
-        <figcaption>2019 · 제11회 커퍼스 챔피언십 시상식</figcaption>
-      </figure>
-      <div class="record-body">
-        <p class="sec-head"><span class="sec-no">ARCHIVE</span><span class="sec-rule" aria-hidden="true"></span><span class="sec-kicker">2019 · 로스팅 부문</span></p>
-        <h2 class="sec-title" id="record-title">상보다 오래 남은 것은,<br>그날의 물음</h2>
-        <p>2019년 킨텍스 카페&amp;베이커리페어에서 열린 제11회 커퍼스 챔피언십 로스팅 부문에서 2위를 했습니다. 상을 받으러 간 자리는 아니었습니다. 내가 볶은 원두가 어느 자리에 있는지 확인하고 싶었고, 같은 자리에서 다른 로스터의 컵을 마시면 제 로스팅에 없던 것이 보일 것 같았습니다.</p>
-        <p>돌아온 뒤 바꾼 것은 하나였습니다. 그날의 향과 온도, 다음 날 잔에서 돌아온 맛을 적어 두는 일. 그 기록이 10년을 이어 온 방식입니다.</p>
-        <blockquote>상을 목적하지 않았고,<br>확인하고 싶은 마음만 가지고 갔습니다.</blockquote>
+    <div class="container record-wrap">
+      <div class="journal-head">
+        <span>BEANWAVE COFFEE JOURNAL</span>
+        <span>ARCHIVE / 2019.10</span>
       </div>
+      <figure class="record-photo">
+        <img src="img/award-2019-bw.jpg" alt="2019 커퍼스 챔피언십 시상식에서 상을 받는 빈웨이브 로스터 권달호"
+             width="733" height="444" loading="lazy">
+      </figure>
+      <div class="record-meta">
+        <p>로스팅 대회 2등 · 빈웨이브 로스터 권달호</p>
+        <p>2019 킨텍스 카페&amp;베이커리페어</p>
+      </div>
+      <h2 class="record-line" id="record-title">한 잔의 맛은 로스팅에서 시작됩니다.</h2>
+      <p class="record-note">상을 받으러 간 자리는 아니었습니다. 내가 볶은 원두가 어느 자리에 있는지 확인하고 싶었고, 같은 자리에서 다른 로스터의 컵을 마시면 제 로스팅에 없던 것이 보일 것 같았습니다. 돌아온 뒤 바꾼 것은 하나였습니다. 그날의 향과 온도, 다음 날 잔에서 돌아온 맛을 적어 두는 일. 그 기록이 10년을 이어 온 방식입니다.</p>
     </div>
   </section>
 
