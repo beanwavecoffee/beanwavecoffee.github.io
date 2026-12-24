@@ -259,7 +259,7 @@ footer{font-size:12px}
 }
 @media(max-width:340px){.listLink svg{display:none}
 }
-</style><style>.antigua .english{font-size:12.6cqw}.antigua .korean{max-width:62%}</style></head><body><div class="paper" id="top">
+</style><style>.antigua .english{font-size:12.6cqw}.antigua .korean{max-width:62%}.bochesa .english{font-size:13.8cqw}.bochesa .korean{max-width:54%;text-wrap:balance;word-break:keep-all}</style></head><body><div class="paper" id="top">
 <header><a class="wordmark" href="https://beanwave.kr/" aria-label="빈웨이브 커피 홈">BEANWAVE <i>Records</i></a><a class="listLink" href="#archive"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg>전체 목록</a></header>
 <main><section aria-label="이 커피와 어울리는 한 곡"><div class="side sideA"><div class="row"><h2 class="micro">SIDE A <b>COFFEE</b></h2><div class="controls"><button id="prev" aria-label="이전 원두"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5 8 12l7 7"/></svg></button><span class="num" id="code" aria-live="polite"></span><button id="next" aria-label="다음 원두"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
 <div class="face" id="face"><div class="disc" id="disc" aria-hidden="true"></div><h1 id="heading" class="english" lang="en"></h1><p class="korean" id="name"></p></div>
@@ -359,6 +359,29 @@ const records=[
   "artist": "The Ben Webster Quintet",
   "duration": "08:04",
   "url": "https://youtu.be/QdAFCrr7eZw"
+},
+{
+  "id": "005",
+  "en": [
+    "ETHIOPIA",
+    "BOCHESA"
+  ],
+  "ko": "에티오피아 시다마 아르베고나 보체사",
+  "color": "#FFAE46",
+  "stripe": "#DE8E33",
+  "details": [
+    "에티오피아 시다마 아르베고나 · G1 워시드",
+    "보체사 워싱스테이션 · 품종 74158",
+    "재배 고도 1,920~2,330m",
+    "과육을 벗긴 뒤 물속에서 36~48시간 발효해요. 건조대에 얇게 펼쳐 손으로 뒤집어 가며 말려요."
+  ],
+  "source": "생두업체 컵노트 기준",
+  "note": "둘이 마실 오후 커피로 보체사를 내리는 날엔, 얼 그레이 향에 어울리는 ‘Tea For Two’를 틀어 보세요. 오스카 피터슨의 피아노에 귀 기울이며 한 모금씩 마셔 봐요. 두 분은 살구와 귤 중 어느 쪽이 먼저 떠오르나요?",
+  "notes": "살구 · 귤 · 얼 그레이",
+  "track": "Tea For Two",
+  "artist": "Oscar Peterson Trio",
+  "duration": "03:19",
+  "url": "https://youtu.be/N7TOpyPMaYs"
 }
 ];
 const $=id=>document.getElementById(id);
@@ -370,7 +393,7 @@ function vinyl(r,mini=false){
 let index=0, timer;
 function notify(text){clearTimeout(timer);$('status').textContent=text;timer=setTimeout(()=>$('status').textContent='',2200)}
 function render(i){index=(i+records.length)%records.length;const r=records[index];
- document.body.classList.toggle('antigua',r.id==='004');document.title='BW-'+r.id+' '+r.ko+' × '+r.track+' | BEANWAVE Records';
+ document.body.classList.toggle('antigua',r.id==='004');document.body.classList.toggle('bochesa',r.id==='005');document.title='BW-'+r.id+' '+r.ko+' × '+r.track+' | BEANWAVE Records';
  for(const [id,value] of Object.entries({name:r.ko,code:'BW-'+r.id,track:r.track,artist:r.artist,note:r.note,taste:r.notes,source:r.source||'',duration:r.duration})) $(id).textContent=value;
  $('face').setAttribute('aria-label',r.ko);$('disc').innerHTML=vinyl(r);$('heading').innerHTML=r.en.map(x=>'<span>'+x+'</span>').join(' ');
  $('details').open=false;$('info').innerHTML=r.details.map(x=>'<p>'+x+'</p>').join('');$('taste').style.setProperty('--stripe',r.stripe);
