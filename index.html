@@ -403,6 +403,32 @@
   .price-list .row b{font-weight:600;color:var(--ink)}
   .price-list .row .won{font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
   .price-note{margin-top:8px;font-size:12px;color:rgba(41,62,53,.5)}
+
+  /* BEANWAVE Records */
+  .site-nav .bw-nav{display:inline-flex; align-items:center; gap:6px; font:italic 700 17px/1.25 Georgia,serif; color:var(--green)}
+  .bw-nav::before{content:""; width:15px; height:15px; border-radius:50%; background:radial-gradient(circle,#ffbe00 0 23%,var(--ink) 25% 43%,#fff 45% 48%,var(--ink) 51%)}
+  .bw-listen{display:flex; align-items:center; gap:clamp(22px,4vw,54px); position:relative; isolation:isolate; overflow:hidden; margin-top:48px; padding:40px clamp(28px,4vw,56px) 40px 21%; background:#fff; color:var(--ink); text-decoration:none; border-block:2px solid currentColor}
+  .bw-disc{position:absolute; z-index:-1; left:5.4%; top:50%; transform:translate(-50%,-50%); width:25%; height:auto; color:#191816}
+  .bw-copy{flex:1}
+  .bw-caption{display:block; font:700 12px/1.4 Consolas,'Courier New',monospace; letter-spacing:.07em}
+  .bw-title{display:block; margin:12px 0 9px; font:900 clamp(30px,3.45vw,44px)/1 Arial,sans-serif; letter-spacing:-.065em; -webkit-text-stroke:.02em}
+  .bw-title i{font:italic 700 1.13em/1 Georgia,'Times New Roman',serif; letter-spacing:-.05em; -webkit-text-stroke:0}
+  .bw-desc{display:block; font-size:15px; line-height:1.7; letter-spacing:-.035em; word-break:keep-all}
+  .bw-go{display:inline-flex; align-items:center; gap:14px; padding:8px 0; border-bottom:1px solid; color:var(--green); font-size:15px; font-weight:700; white-space:nowrap}
+  .bw-listen:hover .bw-go{border-bottom-width:2px; padding-bottom:7px}
+  @media(min-width:901px) and (max-width:1080px){.site-nav{gap:16px}.header-inner{gap:16px}}
+  @media(max-width:760px){
+    .bw-listen{display:block; margin-top:34px; padding:28px 12px 24px 28%}
+    .bw-disc{width:36%; left:6.5%; top:50%}
+    .bw-caption{font-size:11px; letter-spacing:.045em}
+    .bw-title{font-size:clamp(17px,5.05vw,34px); margin:12px 0 10px; white-space:nowrap}
+    .bw-desc{font-size:14px; max-width:18em; text-wrap:balance}
+    .bw-go{font-size:14px; margin-top:12px; padding:6px 0; gap:12px}
+    .bw-listen:hover .bw-go{padding-bottom:5px}
+  }
+  @media(max-width:450px){.site-nav{gap:12px}.site-nav .bw-nav{font-size:16px; gap:5px}}
+  @media(max-width:379px){.header-inner{column-gap:6px}.header-cta{padding-inline:10px}.brand{gap:7px}.brand-sub{letter-spacing:.045em}.site-nav .bw-nav{font-size:15px}}
+  @media(max-width:359px){.brand-sub{display:none}.site-nav{gap:10px}.site-nav a{font-size:12.5px}.bw-title{font-size:4.95vw}.bw-listen{padding-right:12px}}
 </style>
 
 <!-- 구조화 데이터: CafeOrCoffeeShop / LocalBusiness + 대표 원두 Product -->
@@ -604,6 +630,7 @@
       <a href="#roasting">로스팅</a>
       <a href="#flavor">맛의 색</a>
       <a href="#beans">원두</a>
+      <a class="bw-nav" href="/records/" aria-label="BEANWAVE Records, 커피와 음악">Records</a>
       <a href="#brew">내리는 법</a>
       <a href="#visit">매장 안내</a>
     </nav>
@@ -890,6 +917,20 @@
         <p class="fine">싱글 오리진은 생두의 상태에 맞는 프로파일로 볶아, 다 나가면 다음 산지로 이어갑니다. 지금 판매 중인 원두와 실시간 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
         <a class="btn btn-primary" href="https://smartstore.naver.com/beanwave" target="_blank" rel="noopener">스마트스토어에서 원두 보기</a>
       </div>
+
+      <a class="bw-listen" href="/records/">
+        <svg class="bw-disc" viewBox="-223 -223 446 446" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="currentColor" stroke-width="2"><circle r="220"/><circle r="209"/><circle r="198"/><circle r="187"/><circle r="167"/><circle r="156"/><circle r="145"/><circle r="125"/><circle r="114"/><circle r="103"/></g>
+          <circle r="75" fill="#ffbe00"/>
+          <text y="19" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="900" letter-spacing="-3">001</text>
+        </svg>
+        <span class="bw-copy">
+          <span class="bw-caption">LISTEN TO YOUR COFFEE.</span>
+          <span class="bw-title">BEANWAVE <i>Records</i></span>
+          <span class="bw-desc">원두마다 어울리는 음악을 한 곡씩 골랐어요.</span>
+        </span>
+        <span class="bw-go">커피와 음악 만나기 <span aria-hidden="true">→</span></span>
+      </a>
     </div>
   </section>
 
