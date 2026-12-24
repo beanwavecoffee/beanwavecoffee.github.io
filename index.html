@@ -424,6 +424,7 @@
   @media(max-width:450px){.site-nav{gap:12px}.site-nav .bw-nav{font-size:16px; gap:5px}}
   @media(max-width:379px){.header-inner{column-gap:6px}.header-cta{padding-inline:10px}.brand{gap:7px}.brand-sub{letter-spacing:.045em}.site-nav .bw-nav{font-size:15px}}
   @media(max-width:359px){.brand-sub{display:none}.site-nav{gap:10px}.site-nav a{font-size:12.5px}.bw-title{font-size:4.95vw}.bw-listen{padding-right:12px}}
+.shelf-row .bw-choice,.shelf-row .bw-price{display:block;font-size:14px;line-height:1.55;letter-spacing:-.035em;color:var(--green);margin-top:4px;word-break:keep-all;text-align:left}.shelf-row .bw-price{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}.shelf .shelf-row{text-align:left}.shelf-note{margin-top:2px}.shelf-row .shelf-note{font-size:13px}.shelf .shelf-row{padding-block:16px}.shelf-row>span:nth-child(2){flex:1}.shelf-row i{margin-left:0}@media(max-width:600px){.shelf .shelf-row{gap:8px;padding-block:12px}.shelf .shelf-num{padding-left:5px}.shelf-row .bw-price{font-size:12.5px;word-spacing:-.05em}.shelf-row i{margin-right:5px}}
 </style>
 
 <!-- 구조화 데이터: CafeOrCoffeeShop / LocalBusiness + 대표 원두 Product -->
@@ -1017,34 +1018,34 @@
             <div class="shelf-rows" role="group" aria-label="원두 선택">
               <button class="shelf-row" type="button" aria-pressed="true" aria-controls="bean-003" data-meta="시다마 벤사 · G1 내추럴 · 200g">
                 <span class="shelf-num">003</span>
-                <span><strong id="bean-ethiopia-title">봄베</strong><span class="shelf-note">포도 · 건과일 · 핵과류</span></span>
+                <span><strong id="bean-ethiopia-title">봄베</strong><span class="bw-choice">포도와 건과일 향을 좋아한다면</span><span class="shelf-note">포도 · 건과일 · 핵과류</span><span class="bw-price">200g 18,000원</span></span>
                 <i aria-hidden="true"></i>
               </button>
               <button class="shelf-row" type="button" aria-pressed="false" aria-controls="bean-005" data-meta="시다마 아르베고나 · G1 워시드 · 200g">
                 <span class="shelf-num">005</span>
-                <span><strong id="bean-005-title">보체사</strong><span class="shelf-note">살구 · 귤 · 얼 그레이</span></span>
+                <span><strong id="bean-005-title">보체사</strong><span class="bw-choice">얼그레이처럼 향긋한 차를 좋아한다면</span><span class="shelf-note">살구 · 귤 · 얼 그레이</span><span class="bw-price">200g 18,000원</span></span>
                 <i aria-hidden="true"></i>
               </button>
               <button class="shelf-row" type="button" aria-pressed="false" aria-controls="bean-006" data-meta="시다마 벤사 · G1 내추럴 · 200g">
                 <span class="shelf-num">006</span>
-                <span><strong id="bean-006-title">파피초</strong><span class="shelf-note">자두 · 붉은 베리류 · 핵과류</span></span>
+                <span><strong id="bean-006-title">파피초</strong><span class="bw-choice">자두와 베리 향을 좋아한다면</span><span class="shelf-note">자두 · 붉은 베리류 · 핵과류</span><span class="bw-price">200g 20,000원</span></span>
                 <i aria-hidden="true"></i>
               </button>
             </div>
             <div class="shelf-rows" role="group" aria-label="원두 선택" hidden>
               <button class="shelf-row" type="button" aria-pressed="false" aria-controls="bean-chocolat" data-meta="하우스 블렌드 · 200g / 500g / 1kg">
                 <span class="shelf-num">001</span>
-                <span><strong id="bean-chocolat-title">빈쇼콜라</strong><span class="shelf-note">초콜릿 · 견과 · 캐러멜</span></span>
+                <span><strong id="bean-chocolat-title">빈쇼콜라</strong><span class="bw-choice">고소한 라떼를 자주 드신다면</span><span class="shelf-note">초콜릿 · 견과 · 캐러멜</span><span class="bw-price">200g 14,000원 · 500g 28,000원 · 1kg 45,000원</span></span>
                 <i aria-hidden="true"></i>
               </button>
               <button class="shelf-row" type="button" aria-pressed="false" aria-controls="bean-antigua" data-meta="과테말라 · 워시드 · 200g / 500g / 1kg">
                 <span class="shelf-num">004</span>
-                <span><strong id="bean-antigua-title">안티구아 SHB</strong><span class="shelf-note">다크초콜릿 · 호두 · 갈색설탕</span></span>
+                <span><strong id="bean-antigua-title">안티구아 SHB</strong><span class="bw-choice">쌉싸름하고 고소한 커피를 찾는다면</span><span class="shelf-note">다크초콜릿 · 호두 · 갈색설탕</span><span class="bw-price">200g 13,000원 · 500g 26,000원 · 1kg 44,000원</span></span>
                 <i aria-hidden="true"></i>
               </button>
               <button class="shelf-row" type="button" aria-pressed="false" aria-controls="bean-decaf-antigua" data-meta="과테말라 · CO₂ 디카페인 · 200g">
                 <span class="shelf-num">002</span>
-                <span><strong id="bean-decaf-title">안티구아 디카페인</strong><span class="shelf-note">다크초콜릿 · 호두 · 갈색설탕</span></span>
+                <span><strong id="bean-decaf-title">안티구아 디카페인</strong><span class="bw-choice">저녁에도 커피 맛은 즐기고 싶다면</span><span class="shelf-note">다크초콜릿 · 호두 · 갈색설탕</span><span class="bw-price">200g 18,000원</span></span>
                 <i aria-hidden="true"></i>
               </button>
             </div>
@@ -1056,7 +1057,7 @@
           <ul><li><a href="https://beanwave.kr/records/#003">봄베</a> · 포도 · 건과일 · 핵과류</li><li><a href="https://beanwave.kr/records/#005">보체사</a> · 살구 · 귤 · 얼 그레이</li><li><a href="https://beanwave.kr/records/#006">파피초</a> · 자두 · 붉은 베리류 · 핵과류</li><li><a href="https://beanwave.kr/records/#001">빈쇼콜라</a> · 초콜릿 · 견과 · 캐러멜</li><li><a href="https://beanwave.kr/records/#004">안티구아 SHB</a> · 다크초콜릿 · 호두 · 갈색설탕</li><li><a href="https://beanwave.kr/records/#002">안티구아 디카페인</a> · 다크초콜릿 · 호두 · 갈색설탕</li></ul>
         </noscript>
         <div class="beans-foot">
-          <p class="fine">원두를 고르면 사진과 음악이 바뀝니다.<br>판매 여부와 용량, 가격은 스마트스토어에서 확인해 주세요.</p>
+          <p class="fine">원두를 고르면 사진과 음악이 바뀝니다.<br>기본 판매가 기준이며, 할인과 재고는 스마트스토어에서 확인해 주세요.</p>
           <a class="btn btn-primary" href="https://smartstore.naver.com/beanwave" target="_blank" rel="noopener">스마트스토어에서 원두 보기</a>
         </div>
       </div>
@@ -1131,18 +1132,11 @@
           <h3 id="brew-v60-title">핸드드립 V60</h3>
           <dl class="brew-spec">
             <div><dt>원두</dt><dd>15g</dd></div>
-            <div><dt>물 온도</dt><dd>90℃ · 94℃</dd></div>
+            <div><dt>물 온도</dt><dd>90 / 92 / 94℃</dd></div>
             <div><dt>물 양</dt><dd>240g</dd></div>
             <div><dt>시간</dt><dd>약 2분</dd></div>
           </dl>
-          <ol class="pour-steps">
-            <li><span class="t">0:00</span><span>뜸 30g, 30초 기다리기</span></li>
-            <li><span class="t">0:30</span><span>70g (누적 100g)</span></li>
-            <li><span class="t">1:00</span><span>70g (누적 170g)</span></li>
-            <li><span class="t">1:30</span><span>70g (누적 240g)</span></li>
-            <li><span class="t">2:00</span><span>마무리</span></li>
-          </ol>
-          <p class="brew-note">물 온도는 볶은 정도에 따라 다릅니다. 미디엄 다크인 빈쇼콜라는 90℃, 라이트 로스팅한 싱글 오리진은 94℃가 기준입니다.</p>
+          <p class="brew-note" style="margin:0 0 14px">빈쇼콜라와 안티구아 SHB는 90℃, 디카페인은 92℃, 라이트 로스팅한 봄베·보체사·파피초는 94℃로 시작해 보세요.</p><p class="brew-note" style="margin:0 0 14px">종이 필터를 뜨거운 물로 적시고 그 물은 버려요. 분쇄한 원두 15g을 담아 평평하게 고른 뒤 저울을 0으로 맞춰요. 첫 물을 부을 때 타이머를 시작해요.</p><ol class="pour-steps"><li><span class="t">0:00</span><span><b>30g 붓기 · 누적 30g</b><br>가루 전체를 적시고 30초 기다려요.</span></li><li><span class="t">0:30</span><span><b>70g 붓기 · 누적 100g</b><br>가운데부터 작은 원을 그리며 부어요.</span></li><li><span class="t">1:00</span><span><b>70g 붓기 · 누적 170g</b><br>종이 필터가 아닌 원두 위로 부어요.</span></li><li><span class="t">1:30</span><span><b>70g 붓기 · 누적 240g</b><br>저울이 240g을 가리키면 멈춰요.</span></li><li><span class="t">2:00</span><span>드리퍼를 빼고 커피를 살짝 저어요.</span></li></ol><p class="brew-note">먼저 한 모금 맛보세요. 진하면 따뜻한 물을 조금씩 더해요. 이때 더하는 물은 추출에 쓴 240g과 별도예요.</p>
         </article>
 
         <article class="brew-card" aria-labelledby="brew-drip-title">
