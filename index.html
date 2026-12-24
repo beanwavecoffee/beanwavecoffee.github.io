@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>빈웨이브 커피 | 잘 익혀, 더 맛있는 커피 · 부산 로스터리 | BEANWAVE COFFEE ROASTERS</title>
-<meta name="description" content="빈웨이브 커피는 커피 본연의 가치를 연구하며, 생산자부터 소비자까지 모두가 안심하고 즐길 수 있는 건강한 커피 문화를 실천합니다. 부산에서 10년, 직접 볶은 원두와 드립백을 소개합니다.">
-<meta name="keywords" content="빈웨이브 커피, 빈웨이브, BEANWAVE, BEANWAVE COFFEE ROASTERS, 부산 로스터리, 빈쇼콜라, 과테말라 안티구아, 에티오피아 내추럴, 디카페인 안티구아, 원두, 드립백, 핸드드립, 스마트스토어">
+<meta name="description" content="빈웨이브 커피는 커피 본연의 가치를 연구하며, 생산자부터 소비자까지 모두가 안심하고 즐길 수 있는 건강한 커피 문화를 실천합니다. 부산에서 10년, 직접 볶은 원두를 소개합니다.">
+<meta name="keywords" content="빈웨이브 커피, 빈웨이브, BEANWAVE, BEANWAVE COFFEE ROASTERS, 부산 로스터리, 빈쇼콜라, 과테말라 안티구아 SHB 원두, 에티오피아 예가체프 G1 내추럴, 과테말라 안티구아 CO₂ 디카페인 원두, 원두, 핸드드립, 스마트스토어">
 <meta name="robots" content="index, follow">
 <meta name="google-site-verification" content="KJpfaQPvCBLepjW1SRAHFdd1dYuihihs9pigUbmQkDs" />
 <meta name="theme-color" content="#293E35">
@@ -245,7 +245,7 @@
   .bean-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:18px}
   .bean-card{background:#fff; border:1px solid var(--line); border-left:6px solid var(--flavor, var(--choco));
     border-radius:5px; padding:28px 24px 26px; display:flex; flex-direction:column}
-  .bean-card h3{font-family:var(--serif); font-weight:700; font-size:clamp(21px, 2.2vw, 25px); line-height:1.45;
+  .bean-card h3{text-wrap:balance; font-family:var(--serif); font-weight:700; font-size:clamp(21px, 2.2vw, 25px); line-height:1.45;
     letter-spacing:-.03em; margin:0; color:var(--ink)}
   .bean-card .chip{margin-top:16px; align-self:flex-start}
   .bean-card .bean-desc{font-size:15px; margin:16px 0 20px}
@@ -399,7 +399,8 @@
   .faq-list details p{margin:12px 0 2px;font-size:15px;line-height:1.7;color:rgba(41,62,53,.82)}
 
   .price-list{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;display:grid;gap:6px}
-  .price-list .row{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:rgba(41,62,53,.78)}
+  .price-list[hidden]{display:none}
+.price-list .row{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:rgba(41,62,53,.78)}
   .price-list .row b{font-weight:600;color:var(--ink)}
   .price-list .row .won{font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
   .price-note{margin-top:8px;font-size:12px;color:rgba(41,62,53,.5)}
@@ -451,7 +452,7 @@
       "@id": "https://beanwave.kr/#business",
       "name": "빈웨이브 커피",
       "alternateName": "BEANWAVE COFFEE ROASTERS",
-      "description": "커피를 향한 진지한 탐구가 건강한 한 잔을 만들고, 그 정직한 열정이 모두의 행복으로 이어집니다. 10년의 시간 동안 정직하게 쌓아온 로스팅으로 하우스 블렌드 빈쇼콜라와 싱글 오리진, 드립백을 선보입니다.",
+      "description": "커피를 향한 진지한 탐구가 건강한 한 잔을 만들고, 그 정직한 열정이 모두의 행복으로 이어집니다. 10년의 시간 동안 정직하게 쌓아온 로스팅으로 하우스 블렌드 빈쇼콜라와 싱글 오리진을 선보입니다.",
       "url": "https://beanwave.kr/",
       "telephone": "+82-51-203-6777",
       "address": {
@@ -470,7 +471,7 @@
           "closes": "15:00"
         }
       ],
-      "servesCuisine": ["커피", "Coffee", "원두", "드립백"],
+      "servesCuisine": ["커피", "Coffee", "원두"],
       "sameAs": [
         "https://www.instagram.com/beanwave.coffee/",
         "https://smartstore.naver.com/beanwave",
@@ -486,20 +487,11 @@
       "category": "커피 원두 · 하우스 블렌드",
       "brand": { "@type": "Brand", "name": "빈웨이브 커피" },
       "description": "과테말라 안티구아 50%, 콜롬비아 25%, 브라질 25%를 배합한 빈웨이브의 하우스 블렌드. 과테말라와 콜롬비아는 미디엄 다크로 함께 볶고, 브라질은 미디엄으로 따로 볶아 후블렌딩합니다. 향미 노트는 초콜릿, 견과, 캐러멜이며 아메리카노와 빈라떼에 씁니다.",
-      "url": "https://smartstore.naver.com/beanwave",
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "KRW",
-        "lowPrice": 14000,
-        "highPrice": 45000,
-        "offerCount": 3,
-        "availability": "https://schema.org/InStock",
-        "url": "https://smartstore.naver.com/beanwave"
-      },
+      "url": "https://smartstore.naver.com/beanwave/products/13930421779",
       "additionalProperty": [
         { "@type": "PropertyValue", "name": "배합", "value": "과테말라 안티구아 50%, 콜롬비아 25%, 브라질 25%" },
         { "@type": "PropertyValue", "name": "향미 노트", "value": "초콜릿, 견과, 캐러멜" },
-        { "@type": "PropertyValue", "name": "로스팅", "value": "미디엄 다크 · 브라질 별도 볶음 후블렌딩" },
+        { "@type": "PropertyValue", "name": "로스팅", "value": "과테말라·콜롬비아는 미디엄 다크로 함께 볶고, 브라질은 미디엄으로 따로 볶아 후블렌딩" },
         { "@type": "PropertyValue", "name": "맛 계열", "value": "초콜릿 (CHOCOLATE)" },
         { "@type": "PropertyValue", "name": "용량", "value": "200g, 500g, 1kg" },
         { "@type": "PropertyValue", "name": "분쇄", "value": "홀빈, 핸드드립용, 에스프레소용" }
@@ -508,25 +500,16 @@
     {
       "@type": "Product",
       "@id": "https://beanwave.kr/#bean-antigua",
-      "name": "과테말라 안티구아 SHB",
+      "name": "과테말라 안티구아 SHB 원두",
       "alternateName": "GUATEMALA ANTIGUA SHB",
       "category": "커피 원두 · 싱글 오리진",
       "brand": { "@type": "Brand", "name": "빈웨이브 커피" },
-      "description": "과테말라 안티구아 SHB 워시드 원두를 깊게 볶아 산미를 눌러 낸 싱글 오리진. 다크초콜릿, 구운 빵, 호두의 고소한 향미로 매일 마시기 좋습니다.",
-      "url": "https://smartstore.naver.com/beanwave",
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "KRW",
-        "lowPrice": 13000,
-        "highPrice": 44000,
-        "offerCount": 3,
-        "availability": "https://schema.org/OutOfStock",
-        "url": "https://smartstore.naver.com/beanwave"
-      },
+      "description": "과테말라 안티구아 SHB 워시드 원두를 미디엄 다크로 볶은 싱글 오리진. 다크초콜릿, 호두, 갈색설탕의 향미가 느껴집니다.",
+      "url": "https://smartstore.naver.com/beanwave/products/6146974531",
       "additionalProperty": [
         { "@type": "PropertyValue", "name": "산지", "value": "과테말라 안티구아 SHB · 워시드" },
-        { "@type": "PropertyValue", "name": "향미 노트", "value": "다크초콜릿, 구운 빵, 호두" },
-        { "@type": "PropertyValue", "name": "로스팅", "value": "다크" },
+        { "@type": "PropertyValue", "name": "향미 노트", "value": "다크초콜릿, 호두, 갈색설탕" },
+        { "@type": "PropertyValue", "name": "로스팅", "value": "미디엄 다크" },
         { "@type": "PropertyValue", "name": "맛 계열", "value": "초콜릿 (CHOCOLATE)" },
         { "@type": "PropertyValue", "name": "용량", "value": "200g, 500g, 1kg" }
       ]
@@ -538,22 +521,12 @@
       "alternateName": "ETHIOPIA NATURAL",
       "category": "커피 원두 · 싱글 오리진",
       "brand": { "@type": "Brand", "name": "빈웨이브 커피" },
-      "description": "에티오피아 예가체프 G1 내추럴 원두를 라이트 로스팅해 산뜻한 열대과일 향을 살린 싱글 오리진. 필터커피와 플랫화이트에 어울립니다.",
-      "url": "https://smartstore.naver.com/beanwave",
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "KRW",
-        "lowPrice": 18000,
-        "highPrice": 66000,
-        "offerCount": 3,
-        "availability": "https://schema.org/InStock",
-        "url": "https://smartstore.naver.com/beanwave"
-      },
+      "description": "에티오피아 예가체프 G1 내추럴 원두를 라이트 로스팅해 딸기, 라즈베리, 붉은 과일 향을 살린 싱글 오리진. 필터커피와 플랫화이트에 어울립니다.",
       "additionalProperty": [
         { "@type": "PropertyValue", "name": "산지", "value": "에티오피아 예가체프 G1 · 내추럴" },
-        { "@type": "PropertyValue", "name": "향미 노트", "value": "열대과일" },
+        { "@type": "PropertyValue", "name": "향미 노트", "value": "딸기, 라즈베리, 붉은 과일" },
         { "@type": "PropertyValue", "name": "로스팅", "value": "라이트" },
-        { "@type": "PropertyValue", "name": "맛 계열", "value": "열대과일 (TROPICAL FRUIT)" },
+        { "@type": "PropertyValue", "name": "맛 계열", "value": "베리 (BERRY)" },
         { "@type": "PropertyValue", "name": "용도", "value": "필터커피, 플랫화이트" },
         { "@type": "PropertyValue", "name": "용량", "value": "200g, 500g, 1kg" }
       ]
@@ -561,22 +534,15 @@
     {
       "@type": "Product",
       "@id": "https://beanwave.kr/#bean-decaf-antigua",
-      "name": "디카페인 아메리카노 안티구아",
-      "alternateName": "GUATEMALA ANTIGUA CARBONIC DECAF",
+      "name": "과테말라 안티구아 CO₂ 디카페인 원두",
+      "alternateName": "GUATEMALA ANTIGUA CO₂ DECAF",
       "category": "커피 원두 · 디카페인",
       "brand": { "@type": "Brand", "name": "빈웨이브 커피" },
-      "description": "과테말라 안티구아 SHB를 카보닉 디카페인 공정으로 카페인만 걷어내고 고소함을 남긴 미디엄 로스팅 원두. 다크초콜릿, 구운 빵, 호두, 갈색설탕의 향미.",
-      "url": "https://smartstore.naver.com/beanwave",
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "KRW",
-        "price": 18000,
-        "availability": "https://schema.org/InStock",
-        "url": "https://smartstore.naver.com/beanwave"
-      },
+      "description": "과테말라 안티구아 SHB를 CO₂ 디카페인 공정으로 카페인만 걷어내고 고소함을 남긴 미디엄 로스팅 원두. 다크초콜릿, 호두, 갈색설탕의 향미.",
+      "url": "https://smartstore.naver.com/beanwave/products/13940731003",
       "additionalProperty": [
-        { "@type": "PropertyValue", "name": "산지", "value": "과테말라 안티구아 SHB · 카보닉 디카페인(CO2)" },
-        { "@type": "PropertyValue", "name": "향미 노트", "value": "다크초콜릿, 구운 빵, 호두, 갈색설탕" },
+        { "@type": "PropertyValue", "name": "산지", "value": "과테말라 안티구아 SHB · CO₂ 디카페인" },
+        { "@type": "PropertyValue", "name": "향미 노트", "value": "다크초콜릿, 호두, 갈색설탕" },
         { "@type": "PropertyValue", "name": "로스팅", "value": "미디엄" },
         { "@type": "PropertyValue", "name": "맛 계열", "value": "초콜릿 (CHOCOLATE · DECAF)" },
         { "@type": "PropertyValue", "name": "용량", "value": "200g" }
@@ -605,9 +571,8 @@
   "mainEntity": [
     {"@type": "Question", "name": "빈웨이브 커피랩은 언제 문을 여나요?", "acceptedAnswer": {"@type": "Answer", "text": "화요일부터 토요일까지 오전 10시부터 오후 3시까지입니다. 일요일과 월요일은 쉽니다."}},
     {"@type": "Question", "name": "매장 위치와 주차는 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "부산광역시 강서구 명지오션시티10로 114, 114동 1층 B110호입니다. 매장 전용 주차장은 없습니다."}},
-    {"@type": "Question", "name": "원두는 어떻게 사나요?", "acceptedAnswer": {"@type": "Answer", "text": "매장에서 직접 고르실 수 있고, 스마트스토어에서도 주문하실 수 있습니다. 원두는 주문에 맞춰 볶습니다."}},
+    {"@type": "Question", "name": "원두는 어떻게 사나요?", "acceptedAnswer": {"@type": "Answer", "text": "매장에서 직접 고르실 수 있고, 스마트스토어에서도 주문하실 수 있습니다. 스마트스토어에서는 볶은 지 2~7일 된 원두를 보내드립니다. 기본 배송비는 3,000원이며, 26,000원 이상 주문하면 기본 배송비가 무료입니다."}},
     {"@type": "Question", "name": "로스팅은 얼마나 자주 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "한 번에 소량씩, 필요한 만큼 자주 볶습니다. 볶은 날짜를 표기해 드리며, 맛을 보시고 고르시는 것을 권합니다."}},
-    {"@type": "Question", "name": "드립백도 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "있습니다. 매장과 스마트스토어에서 만나 보실 수 있고, 선물용 구성도 문의해 주세요."}},
     {"@type": "Question", "name": "어떤 원두를 골라야 할지 모르겠어요.", "acceptedAnswer": {"@type": "Answer", "text": "다섯 색 컬러맵으로 향미 계열을 보여 드립니다. 밝고 화사한 과일 쪽부터 깊고 풍성한 발효 쪽까지, 취향을 말씀해 주시면 맞춰 드립니다."}}
   ]
 }
@@ -805,9 +770,9 @@
   <!-- 04 원두 -->
   <section class="section" id="beans" aria-labelledby="beans-title">
     <div class="container">
-      <p class="sec-head"><span class="sec-no">04</span><span class="sec-rule" aria-hidden="true"></span><span class="sec-kicker">지금 볶는 원두 · Beans</span></p>
-      <h2 class="sec-title" id="beans-title">지금 볶는 원두</h2>
-      <p class="sec-lead">빈웨이브가 지금 볶고 있는 원두입니다. 분쇄는 홀빈, 핸드드립용, 에스프레소용 중에서 고르실 수 있으며, 용량과 가격, 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
+      <p class="sec-head"><span class="sec-no">04</span><span class="sec-rule" aria-hidden="true"></span><span class="sec-kicker">원두 소개 · Beans</span></p>
+      <h2 class="sec-title" id="beans-title">빈웨이브의 원두</h2>
+      <p class="sec-lead">빈웨이브에서 볶아 온 원두를 소개합니다. 분쇄는 홀빈, 핸드드립용, 에스프레소용 중에서 고르실 수 있습니다.</p>
 
       <article class="feature" aria-labelledby="bean-chocolat-title">
         <figure class="feature-figure">
@@ -844,7 +809,6 @@
             <div class="row"><span>200g</span><span class="won">—</span></div>
             <div class="row"><span>500g</span><span class="won">—</span></div>
             <div class="row"><span>1kg</span><span class="won">—</span></div>
-            <p class="price-note">표기 가격은 매장·스마트스토어와 같습니다. 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
           </div>
           <p class="fine" style="margin-top:16px">여기서 ‘초콜릿’은 첨가물이 아니라 원두에서 느껴지는 향미를 가리킵니다.</p>
         </div>
@@ -852,14 +816,14 @@
 
       <div class="bean-grid">
         <article class="bean-card" style="--flavor:#B47B46" aria-labelledby="bean-antigua-title">
-          <h3 id="bean-antigua-title">과테말라 안티구아 SHB</h3>
+          <h3 id="bean-antigua-title">과테말라 안티구아 SHB 원두</h3>
           <p class="bean-en">GUATEMALA ANTIGUA SHB</p>
-          <p class="chip"><span class="dot dot-choco" aria-hidden="true"></span>초콜릿 계열 · 다크</p>
-          <p class="bean-desc">깊게 볶아 산미를 덜어 내고, 고소함을 남긴 싱글 오리진입니다.</p>
+          <p class="chip"><span class="dot dot-choco" aria-hidden="true"></span>초콜릿 계열 · 미디엄 다크</p>
+          <p class="bean-desc">다크초콜릿의 쌉싸름함에 호두의 고소함과 갈색설탕의 단맛이 어우러지는 싱글 오리진입니다.</p>
           <dl class="spec-list">
             <dt>산지</dt><dd>과테말라 안티구아 SHB · 워시드</dd>
-            <dt>향미 노트</dt><dd>다크초콜릿 · 구운 빵 · 호두</dd>
-            <dt>로스팅</dt><dd>깊게 볶아 산미 없이 깔끔하게</dd>
+            <dt>향미 노트</dt><dd>다크초콜릿 · 호두 · 갈색설탕</dd>
+            <dt>로스팅</dt><dd>미디엄 다크</dd>
             <dt>어울리는 쪽</dt><dd>아메리카노 · 드립백</dd>
             <dt>용량</dt><dd>200g · 500g · 1kg</dd>
           </dl>
@@ -868,7 +832,6 @@
             <div class="row"><span>200g</span><span class="won">—</span></div>
             <div class="row"><span>500g</span><span class="won">—</span></div>
             <div class="row"><span>1kg</span><span class="won">—</span></div>
-            <p class="price-note">표기 가격은 매장·스마트스토어와 같습니다. 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
           </div>
         </article>
 
@@ -889,18 +852,17 @@
             <div class="row"><span>200g</span><span class="won">—</span></div>
             <div class="row"><span>500g</span><span class="won">—</span></div>
             <div class="row"><span>1kg</span><span class="won">—</span></div>
-            <p class="price-note">표기 가격은 매장·스마트스토어와 같습니다. 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
           </div>
         </article>
 
         <article class="bean-card" style="--flavor:#B47B46" aria-labelledby="bean-decaf-title">
-          <h3 id="bean-decaf-title">디카페인 아메리카노 안티구아</h3>
-          <p class="bean-en">GUATEMALA ANTIGUA CARBONIC DECAF</p>
+          <h3 id="bean-decaf-title">과테말라 안티구아 CO₂ 디카페인 원두</h3>
+          <p class="bean-en">GUATEMALA ANTIGUA CO₂ DECAF</p>
           <p class="chip"><span class="dot dot-choco" aria-hidden="true"></span>초콜릿 계열 · 미디엄 · DECAF</p>
           <p class="bean-desc">카페인은 걷어내고 고소함은 그대로 지킨 디카페인 원두입니다.</p>
           <dl class="spec-list">
-            <dt>산지</dt><dd>과테말라 안티구아 SHB · 카보닉 디카페인(CO2)</dd>
-            <dt>향미 노트</dt><dd>다크초콜릿 · 구운 빵 · 호두 · 갈색설탕</dd>
+            <dt>산지</dt><dd>과테말라 안티구아 SHB · CO₂ 디카페인</dd>
+            <dt>향미 노트</dt><dd>다크초콜릿 · 호두 · 갈색설탕</dd>
             <dt>로스팅</dt><dd>카페인만 걷어내고 고소함을 남긴 미디엄</dd>
             <dt>어울리는 쪽</dt><dd>늦은 시간의 한 잔</dd>
             <dt>용량</dt><dd>200g</dd>
@@ -908,13 +870,12 @@
           <!-- 가격 구조: 값 확정 후 hidden 제거하고 각 .won 안에 금액 입력 -->
           <div class="price-list" hidden aria-label="용량별 가격">
             <div class="row"><span>200g</span><span class="won">—</span></div>
-            <p class="price-note">표기 가격은 매장·스마트스토어와 같습니다. 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
           </div>
         </article>
       </div>
 
       <div class="beans-foot">
-        <p class="fine">싱글 오리진은 생두의 상태에 맞는 프로파일로 볶아, 다 나가면 다음 산지로 이어갑니다. 지금 판매 중인 원두와 실시간 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
+        <p class="fine">싱글 오리진은 생두의 상태에 맞는 프로파일로 볶아, 다 나가면 다음 산지로 이어갑니다. 현재 판매 중인 원두의 용량과 가격, 재고는 스마트스토어에서 확인하실 수 있습니다.</p>
         <a class="btn btn-primary" href="https://smartstore.naver.com/beanwave" target="_blank" rel="noopener">스마트스토어에서 원두 보기</a>
       </div>
 
@@ -945,7 +906,7 @@
         <video class="brew-video" src="media/espresso.mp4?v=20261222" poster="media/espresso-poster.jpg?v=20261222"
                width="540" height="720" autoplay muted loop playsinline
                aria-label="빈웨이브 매장에서 빈쇼콜라를 추출하는 모습"></video>
-        <figcaption>매장의 추출. 18g을 93℃에서 1:2로, 30초 전후.</figcaption>
+        <figcaption>매장에서 빈쇼콜라를 추출하는 모습입니다. 원두 18g, 물 온도 93℃, 추출 비율 1:2, 약 30초.</figcaption>
       </figure>
 
       <div class="brew-grid">
@@ -985,7 +946,7 @@
           <h3 id="brew-espresso-title">에스프레소</h3>
           <dl class="brew-spec">
             <div><dt>원두</dt><dd>18g</dd></div>
-            <div><dt>물 온도</dt><dd>90–92℃</dd></div>
+            <div><dt>물 온도</dt><dd>93℃ 내외</dd></div>
             <div><dt>추출량</dt><dd>36g</dd></div>
             <div><dt>시간</dt><dd>약 30초</dd></div>
           </dl>
@@ -1006,7 +967,7 @@
       <div>
         <p class="sec-head"><span class="sec-no">06</span><span class="sec-rule" aria-hidden="true"></span><span class="sec-kicker">매장 안내 · Visit</span></p>
         <h2 id="visit-title">빈웨이브 커피랩,<br>한 잔을 내리는 자리</h2>
-        <p class="visit-lead">굽는 곳은 따로 있습니다. 빈웨이브 커피랩은 로스팅한 원두로 한 잔을 내리고, 그 향과 맛을 나누는 자리입니다. 원두와 드립백을 만나 보시고, 궁금한 점은 편하게 물어보세요.</p>
+        <p class="visit-lead">굽는 곳은 따로 있습니다. 빈웨이브 커피랩은 로스팅한 원두로 한 잔을 내리고, 그 향과 맛을 나누는 자리입니다. 원두를 만나 보시고, 궁금한 점은 편하게 물어보세요.</p>
         <div class="visit-actions">
           <a class="btn btn-cream" href="https://smartstore.naver.com/beanwave" target="_blank" rel="noopener">스마트스토어에서 원두 보기</a>
           <a class="btn btn-outline-light" href="https://naver.me/5R47CVwJ" target="_blank" rel="noopener">네이버 플레이스</a>
@@ -1039,9 +1000,8 @@
       <div class="faq-list">
         <details><summary>빈웨이브 커피랩은 언제 문을 여나요?</summary><p>화요일부터 토요일까지 오전 10시부터 오후 3시까지입니다. 일요일과 월요일은 쉽니다.</p></details>
         <details><summary>매장 위치와 주차는 어떻게 되나요?</summary><p>부산광역시 강서구 명지오션시티10로 114, 114동 1층 B110호입니다. 매장 전용 주차장은 없습니다.</p></details>
-        <details><summary>원두는 어떻게 사나요?</summary><p>매장에서 직접 고르실 수 있고, 스마트스토어에서도 주문하실 수 있습니다. 원두는 주문에 맞춰 볶습니다.</p></details>
+        <details><summary>원두는 어떻게 사나요?</summary><p>매장에서 직접 고르실 수 있고, 스마트스토어에서도 주문하실 수 있습니다. 스마트스토어에서는 볶은 지 2~7일 된 원두를 보내드립니다. 기본 배송비는 3,000원이며, 26,000원 이상 주문하면 기본 배송비가 무료입니다.</p></details>
         <details><summary>로스팅은 얼마나 자주 하나요?</summary><p>한 번에 소량씩, 필요한 만큼 자주 볶습니다. 볶은 날짜를 표기해 드리며, 맛을 보시고 고르시는 것을 권합니다.</p></details>
-        <details><summary>드립백도 있나요?</summary><p>있습니다. 매장과 스마트스토어에서 만나 보실 수 있고, 선물용 구성도 문의해 주세요.</p></details>
         <details><summary>어떤 원두를 골라야 할지 모르겠어요.</summary><p>다섯 색 컬러맵으로 향미 계열을 보여 드립니다. 밝고 화사한 과일 쪽부터 깊고 풍성한 발효 쪽까지, 취향을 말씀해 주시면 맞춰 드립니다.</p></details>
       </div>
     </div>
