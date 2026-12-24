@@ -259,7 +259,7 @@ footer{font-size:12px}
 }
 @media(max-width:340px){.listLink svg{display:none}
 }
-</style></head><body><div class="paper" id="top">
+</style><style>.antigua .english{font-size:12.6cqw}.antigua .korean{max-width:62%}</style></head><body><div class="paper" id="top">
 <header><a class="wordmark" href="https://beanwave.kr/" aria-label="빈웨이브 커피 홈">BEANWAVE <i>Records</i></a><a class="listLink" href="#archive"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg>전체 목록</a></header>
 <main><section aria-label="이 커피와 어울리는 한 곡"><div class="side sideA"><div class="row"><h2 class="micro">SIDE A <b>COFFEE</b></h2><div class="controls"><button id="prev" aria-label="이전 원두"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5 8 12l7 7"/></svg></button><span class="num" id="code" aria-live="polite"></span><button id="next" aria-label="다음 원두"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
 <div class="face" id="face"><div class="disc" id="disc" aria-hidden="true"></div><h1 id="heading" class="english" lang="en"></h1><p class="korean" id="name"></p></div>
@@ -336,7 +336,30 @@ const records=[
     "artist": "Mulatu Astatke",
     "duration": "06:17",
     "url": "https://youtu.be/te9CHZCKWkU"
-  }
+  },
+{
+  "id": "004",
+  "en": [
+    "GUATEMALA",
+    "ANTIGUA"
+  ],
+  "ko": "과테말라 안티구아 SHB",
+  "color": "#f27952",
+  "stripe": "#a66030",
+  "details": [
+    "과테말라 안티구아 · SHB 워시드",
+    "해발 1,700m · 카투라 · 버번",
+    "10월부터 이듬해 3월까지 수확해요.",
+    "로스팅 · 미디엄 다크"
+  ],
+  "source": "",
+  "note": "식사를 마치고 커피 한 잔을 내린 오후, 다크초콜릿의 쌉싸름함에 벤 웹스터의 낮은 테너 색소폰 소리를 곁들여 봐요. 한 모금 넘기고 나서 길게 뻗은 음이 어떻게 잦아드는지 들어 보세요.",
+  "notes": "다크초콜릿 · 호두 · 갈색설탕",
+  "track": "Soulville",
+  "artist": "The Ben Webster Quintet",
+  "duration": "08:04",
+  "url": "https://youtu.be/QdAFCrr7eZw"
+}
 ];
 const $=id=>document.getElementById(id);
 const at=id=>records.findIndex(x=>x.id===id);
@@ -347,7 +370,7 @@ function vinyl(r,mini=false){
 let index=0, timer;
 function notify(text){clearTimeout(timer);$('status').textContent=text;timer=setTimeout(()=>$('status').textContent='',2200)}
 function render(i){index=(i+records.length)%records.length;const r=records[index];
- document.title='BW-'+r.id+' '+r.ko+' × '+r.track+' | BEANWAVE Records';
+ document.body.classList.toggle('antigua',r.id==='004');document.title='BW-'+r.id+' '+r.ko+' × '+r.track+' | BEANWAVE Records';
  for(const [id,value] of Object.entries({name:r.ko,code:'BW-'+r.id,track:r.track,artist:r.artist,note:r.note,taste:r.notes,source:r.source||'',duration:r.duration})) $(id).textContent=value;
  $('face').setAttribute('aria-label',r.ko);$('disc').innerHTML=vinyl(r);$('heading').innerHTML=r.en.map(x=>'<span>'+x+'</span>').join(' ');
  $('details').open=false;$('info').innerHTML=r.details.map(x=>'<p>'+x+'</p>').join('');$('taste').style.setProperty('--stripe',r.stripe);
