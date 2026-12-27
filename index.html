@@ -1073,6 +1073,10 @@
             rows.forEach(btn => btn.setAttribute('aria-pressed', btn === row));
             covers.forEach(cover => { cover.hidden = cover.id !== row.getAttribute('aria-controls'); });
             meta.textContent = row.dataset.meta;
+            const shop = shelf.querySelector('.beans-foot a');
+            const selection = {'bean-003':['봄베','https://smartstore.naver.com/beanwave/products/13974135290'],'bean-006':['파피초','https://smartstore.naver.com/beanwave/products/13974135535']}[row.getAttribute('aria-controls')];
+            shop.href = selection ? selection[1] : 'https://smartstore.naver.com/beanwave';
+            shop.textContent = selection ? selection[0]+' 200g 스마트스토어에서 보기' : '스마트스토어에서 원두 보기';
           }
           function selectGroup(index, row) {
             switches.forEach((btn,i) => btn.setAttribute('aria-pressed', i === index));
@@ -1092,10 +1096,15 @@
             }
           }
           window.addEventListener('hashchange', followBean);
+          pick(shelf.querySelector('.shelf-row[aria-pressed="true"]'));
           followBean();
         })();
       </script>
 
+      <a href="/journal-bombe-faficho.html" id="journal-01" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:clamp(18px,4vw,38px);margin:32px 0 12px;background:#293e35;color:#fbf8ef;border-radius:16px;text-decoration:none;word-break:keep-all">
+        <span><span style="display:block;font:600 12px/1.6 monospace;letter-spacing:.12em;color:#e3d3ad;margin-bottom:12px">BEANWAVE JOURNAL &nbsp; / &nbsp; 01</span><strong style="font-size:clamp(21px,3.2vw,32px);line-height:1.5;letter-spacing:-.04em">같은 마을에서 자란 두 커피, 봄베와 파피초</strong><span style="display:block;font-size:15px;line-height:1.8;margin-top:8px">포도와 건과일, 자두와 붉은 베리. 두 잔을 나란히 내려 볼까요?</span></span>
+        <span style="font-size:15px;font-weight:700">저널 읽기 ↗</span>
+      </a>
       <a class="bw-listen" href="/records/">
         <svg class="bw-disc" viewBox="-223 -223 446 446" aria-hidden="true" focusable="false">
           <g fill="none" stroke="currentColor" stroke-width="2"><circle r="220"/><circle r="209"/><circle r="198"/><circle r="187"/><circle r="167"/><circle r="156"/><circle r="145"/><circle r="125"/><circle r="114"/><circle r="103"/></g>
