@@ -259,7 +259,7 @@ footer{font-size:12px}
 }
 @media(max-width:340px){.listLink svg{display:none}
 }
-.coffee .source{display:block;color:#34342f;font-size:15px;line-height:1.65;margin:8px 0 4px;word-break:keep-all}.taste-label{font:600 12px/1.5 Arial,sans-serif;letter-spacing:.04em;color:#5a574e;margin:0 0 7px}.bw-guide{border-top:2px solid #191815;padding:21px 0 27px;display:grid;grid-template-columns:1fr 1fr;column-gap:50px;align-items:start;font-size:15px;line-height:1.8;letter-spacing:-.025em;word-break:keep-all}.bw-guide h3{font-size:20px;margin:0 0 12px;letter-spacing:-.04em}.bw-guide p{margin:0 0 12px}.bw-guide summary{font-size:15px;color:#161513;font-weight:700}.bw-guide details{border-top:1px solid #bcb9ae;padding:4px 0;margin-top:12px}.bw-guide details div{padding:6px 0}.bw-guide ol{list-style:none;padding:0;margin:12px 0}.bw-guide li{display:grid;grid-template-columns:50px 1fr;gap:5px;padding:8px 0;border-top:1px solid #ddd}.bw-guide time{font:600 15px/1.7 Consolas,monospace}.bw-buy{background:#f6f4ee;padding:20px 22px;border-left:5px solid var(--accent)}.bw-buy a{display:block;padding:11px 14px;background:#181714;color:white;text-align:center;text-decoration:none;font-weight:700;font-size:14px;margin:6px 0 0}.bw-buy small{display:block;color:#595851;font-size:13px}.bw-buy .off{color:#55544e;margin:0}.bw-buy .off b{display:block;color:#161513}.bw-buy a:hover{background:#34392c}@media(max-width:760px){.bw-guide{display:block}.bw-buy{margin-top:18px}.bw-guide h3{font-size:18px}.coffee .source{font-size:14px}.bw-guide{padding:20px 0}}
+.coffee .source{display:block;color:#34342f;font-size:15px;line-height:1.65;margin:8px 0 4px;word-break:keep-all}.taste-label{font:600 12px/1.5 Arial,sans-serif;letter-spacing:.04em;color:#5a574e;margin:0 0 7px}.bw-guide{border-top:2px solid #191815;padding:21px 0 27px;display:grid;grid-template-columns:1fr 1fr;column-gap:50px;align-items:start;font-size:15px;line-height:1.8;letter-spacing:-.025em;word-break:keep-all}.bw-guide h3{font-size:20px;margin:0 0 12px;letter-spacing:-.04em}.bw-guide p{margin:0 0 12px}.bw-guide summary{font-size:15px;color:#161513;font-weight:700}.bw-guide details{border-top:1px solid #bcb9ae;padding:4px 0;margin-top:12px}.bw-guide details div{padding:6px 0}.bw-guide ol{list-style:none;padding:0;margin:12px 0}.bw-guide li{display:grid;grid-template-columns:50px 1fr;gap:5px;padding:8px 0;border-top:1px solid #ddd}.bw-guide time{font:600 15px/1.7 Consolas,monospace}.bw-buy{background:#f6f4ee;padding:20px 22px;border-left:5px solid var(--accent)}.bw-buy a{display:block;padding:11px 14px;background:#181714;color:white;text-align:center;text-decoration:none;font-weight:700;font-size:14px;margin:6px 0 0}.bw-buy small{display:block;color:#595851;font-size:13px}.bw-buy .off{color:#55544e;margin:0}.bw-buy .off b{display:block;color:#161513}.bw-buy a:hover{background:#34392c}.bw-buy a.alt{background:#fff;color:#181714;border:1px solid #cfcbc0;font-weight:600;font-size:13px}.bw-buy a.alt:hover{background:#ece8dd}@media(max-width:760px){.bw-guide{display:block}.bw-buy{margin-top:18px}.bw-guide h3{font-size:18px}.coffee .source{font-size:14px}.bw-guide{padding:20px 0}}
 </style><style>.antigua .english{font-size:12.6cqw}.antigua .korean{max-width:62%}.bochesa .english{font-size:13.8cqw}.bochesa .korean{max-width:54%;text-wrap:balance;word-break:keep-all}</style></head><body><div class="paper" id="top">
 <header><a class="wordmark" href="https://beanwave.kr/" aria-label="빈웨이브 커피 홈">BEANWAVE <i>Records</i></a><a class="listLink" href="#archive"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg>전체 목록</a></header>
 <main><section aria-label="이 커피와 어울리는 한 곡"><div class="side sideA"><div class="row"><h2 class="micro">SIDE A <b>COFFEE</b></h2><div class="controls"><button id="prev" aria-label="이전 원두"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5 8 12l7 7"/></svg></button><span class="num" id="code" aria-live="polite"></span><button id="next" aria-label="다음 원두"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
@@ -276,7 +276,6 @@ footer{font-size:12px}
 <noscript>원두별 음악을 보려면 자바스크립트를 켜 주세요.</noscript>
 <script>
 (()=>{
-const shopOpen=[];
 const records=[
   {
     "id": "001",
@@ -307,11 +306,11 @@ const records=[
       "temp": 90,
       "products": [
         {
-          "url": "https://worldnet1.cafe24.com/product/detail.html?product_no=51",
+          "url": "https://beanwavestore.com/product/detail.html?product_no=51",
           "weight": "200g / 500g"
         },
         {
-          "url": "https://worldnet1.cafe24.com/product/detail.html?product_no=52",
+          "url": "https://beanwavestore.com/product/detail.html?product_no=52",
           "weight": "1kg"
         }
       ]
@@ -346,7 +345,7 @@ const records=[
       "temp": 92,
       "products": [
         {
-          "url": "https://worldnet1.cafe24.com/product/detail.html?product_no=53",
+          "url": "https://beanwavestore.com/product/detail.html?product_no=53",
           "weight": "200g"
         }
       ]
@@ -382,7 +381,7 @@ const records=[
       "temp": 94,
       "products": [
         {
-          "url": "https://worldnet1.cafe24.com/product/detail.html?product_no=56",
+          "url": "https://beanwavestore.com/product/detail.html?product_no=56",
           "weight": "200g"
         }
       ]
@@ -418,11 +417,11 @@ const records=[
       "temp": 90,
       "products": [
         {
-          "url": "https://worldnet1.cafe24.com/product/detail.html?product_no=54",
+          "url": "https://beanwavestore.com/product/detail.html?product_no=54",
           "weight": "200g / 500g"
         },
         {
-          "url": "https://worldnet1.cafe24.com/product/detail.html?product_no=55",
+          "url": "https://beanwavestore.com/product/detail.html?product_no=55",
           "weight": "1kg"
         }
       ]
@@ -459,7 +458,7 @@ const records=[
       "temp": 94,
       "products": [
         {
-          "url": "https://worldnet1.cafe24.com/product/detail.html?product_no=57",
+          "url": "https://beanwavestore.com/product/detail.html?product_no=57",
           "weight": "200g"
         }
       ]
@@ -496,7 +495,7 @@ const records=[
       "temp": 94,
       "products": [
         {
-          "url": "https://worldnet1.cafe24.com/product/detail.html?product_no=58",
+          "url": "https://beanwavestore.com/product/detail.html?product_no=58",
           "weight": "200g"
         }
       ]
@@ -515,7 +514,7 @@ function render(i){index=(i+records.length)%records.length;const r=records[index
  document.body.classList.toggle('antigua',r.id==='004');document.body.classList.toggle('bochesa',r.id==='005');document.title='BW-'+r.id+' '+r.ko+' × '+r.track+' | BEANWAVE Records';
  for(const [id,value] of Object.entries({name:r.ko,code:'BW-'+r.id,track:r.track,artist:r.artist,note:r.note,taste:r.notes,duration:r.duration})) $(id).textContent=value;
  $('face').setAttribute('aria-label',r.ko);$('disc').innerHTML=vinyl(r);$('heading').innerHTML=r.en.map(x=>'<span>'+x+'</span>').join(' ');
- const b=r.guide;$('source').textContent=b.line;$('cupTitle').textContent=b.name+' 한 잔, 이렇게 맛보세요';$('cupText').textContent=b.taste;$('brewCard').open=false;$('brewTitle').textContent='V60 내리는 법 · '+b.temp+'℃ · 15g · 240g · 약 2분';$('milk').hidden=r.id!=='001';$('milk').textContent=r.id==='001'?'에스프레소는 원두 18g에 물 온도 93℃, 약 30초에 36g을 받아 보세요.':'';$('buy').style.setProperty('--accent',r.stripe);$('buyTitle').textContent=b.name+' 다시 주문하기';$('buyLinks').replaceChildren();const direct={'003':'https://smartstore.naver.com/beanwave/products/13974135290','006':'https://smartstore.naver.com/beanwave/products/13974135535'}[r.id];if(direct){const a=document.createElement('a');a.href=direct;a.target='_blank';a.rel='noopener noreferrer';a.textContent=b.name+' 200g · 스마트스토어에서 주문하기 ↗';$('buyLinks').append(a)}else{for(const item of b.products){const enabled=shopOpen.includes(item.url);const link=document.createElement(enabled?'a':'p');if(enabled){link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=item.weight+' · 쇼핑몰에서 주문하기 ↗'}else{link.className='off';link.textContent=item.weight} $('buyLinks').append(link)}if(!b.products.some(p=>shopOpen.includes(p.url))){const msg=document.createElement('small');msg.textContent='빈웨이브 자사몰을 준비하고 있어요. 오픈 후 여기서 주문하실 수 있어요.';$('buyLinks').append(msg)}}
+ const b=r.guide;$('source').textContent=b.line;$('cupTitle').textContent=b.name+' 한 잔, 이렇게 맛보세요';$('cupText').textContent=b.taste;$('brewCard').open=false;$('brewTitle').textContent='V60 내리는 법 · '+b.temp+'℃ · 15g · 240g · 약 2분';$('milk').hidden=r.id!=='001';$('milk').textContent=r.id==='001'?'에스프레소는 원두 18g에 물 온도 93℃, 약 30초에 36g을 받아 보세요.':'';$('buy').style.setProperty('--accent',r.stripe);$('buyTitle').textContent=b.name+' 주문하기';$('buyLinks').replaceChildren();for(const item of b.products){const a=document.createElement('a');a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=item.weight+' · 자사몰에서 주문하기 ↗';$('buyLinks').append(a)}const ss={'003':['봄베 200g','https://smartstore.naver.com/beanwave/products/13974135290'],'006':['파피초 200g','https://smartstore.naver.com/beanwave/products/13974135535']}[r.id];const alt=document.createElement('a');alt.className='alt';alt.href=ss?ss[1]:'https://smartstore.naver.com/beanwave';alt.target='_blank';alt.rel='noopener noreferrer';alt.textContent=(ss?ss[0]+' · ':'')+'네이버 스마트스토어에서 보기 ↗';$('buyLinks').append(alt)
  $('details').open=false;$('info').innerHTML=r.details.map(x=>'<p>'+x+'</p>').join('');$('taste').style.setProperty('--stripe',r.stripe);
  $('listen').href=r.url;$('listen').setAttribute('aria-label',r.artist+'의 '+r.track+' YouTube에서 듣기 (새 창)');
  document.querySelectorAll('.entry').forEach((a,n)=>n===index?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
