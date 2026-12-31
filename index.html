@@ -241,6 +241,8 @@
   .beans-cta{display:flex; flex-direction:column; align-items:flex-end; gap:8px}
   .beans-alt{font-size:13px; color:var(--muted); text-underline-offset:3px}
   .beans-alt:hover{color:var(--green)}
+    .beans-cta .beans-kilo[hidden]{display:none}
+    .beans-cta .btn{width:100%}
   @media(max-width:800px){
     .shelf-link{display:block; margin-top:10px}
     .shelf-link em{display:inline-block; margin-top:10px}
@@ -301,7 +303,7 @@
   .visit-info .row{display:grid; grid-template-columns:104px 1fr; gap:14px; padding:16px 0; border-bottom:1px solid rgba(251,248,239,.18)}
   .visit-info dt{font-size:12.5px; color:#AEBDB2; letter-spacing:.04em; padding-top:2px}
   .visit-info dd{margin:0; font-size:15.5px; line-height:1.7; color:#F3EFE5}
-  .visit-info a{color:var(--paper); text-decoration:underline; text-decoration-color:rgba(251,248,239,.35); text-underline-offset:4px}
+  .visit-info a{overflow-wrap:anywhere; color:var(--paper); text-decoration:underline; text-decoration-color:rgba(251,248,239,.35); text-underline-offset:4px}
   .visit-info a:hover{text-decoration-color:var(--paper)}
 
   /* ── 푸터 ── */
@@ -946,10 +948,11 @@
           <ul><li><a href="https://beanwave.kr/records/#003">봄베</a> · 포도 · 건과일 · 핵과류</li><li><a href="https://beanwave.kr/records/#005">보체사</a> · 살구 · 귤 · 얼 그레이</li><li><a href="https://beanwave.kr/records/#006">파피초</a> · 자두 · 붉은 베리류 · 핵과류</li><li><a href="https://beanwave.kr/records/#001">빈쇼콜라</a> · 초콜릿 · 견과 · 캐러멜</li><li><a href="https://beanwave.kr/records/#004">안티구아 SHB</a> · 다크초콜릿 · 호두 · 갈색설탕</li><li><a href="https://beanwave.kr/records/#002">안티구아 디카페인</a> · 다크초콜릿 · 호두 · 갈색설탕</li></ul>
         </noscript>
         <div class="beans-foot">
-          <p class="fine">원두를 고르면 사진과 음악이 바뀝니다.<br>기본 판매가 기준이며, 할인과 재고는 쇼핑몰과 스마트스토어에서 확인해 주세요.</p>
+          <p class="fine">원두에 한 곡을 곁들인 쇼핑몰, 빈웨이브 레코드.<br>기본 판매가 기준이며, 할인과 재고는 쇼핑몰과 스마트스토어에서 확인해 주세요.</p>
           <div class="beans-cta">
             <a class="btn btn-primary" href="https://beanwavestore.com" target="_blank" rel="noopener">쇼핑몰에서 원두 보기</a>
-            <a class="beans-alt" href="https://smartstore.naver.com/beanwave" target="_blank" rel="noopener">스마트스토어에서 보기 ↗</a>
+            <a class="btn btn-ghost beans-kilo" target="_blank" rel="noopener" hidden></a>
+          <a class="beans-alt" href="https://smartstore.naver.com/beanwave" target="_blank" rel="noopener">스마트스토어에서 보기 ↗</a>
           </div>
         </div>
       </div>
@@ -971,12 +974,22 @@
               'bean-003':['봄베','https://beanwavestore.com/product/detail.html?product_no=56','https://smartstore.naver.com/beanwave/products/13974135290'],
               'bean-005':['보체사','https://beanwavestore.com/product/detail.html?product_no=57',''],
               'bean-006':['파피초','https://beanwavestore.com/product/detail.html?product_no=58','https://smartstore.naver.com/beanwave/products/13974135535'],
-              'bean-chocolat':['빈쇼콜라','https://beanwavestore.com/product/detail.html?product_no=51',''],
-              'bean-antigua':['안티구아 SHB','https://beanwavestore.com/product/detail.html?product_no=54',''],
+              'bean-chocolat':['빈쇼콜라','https://beanwavestore.com/product/detail.html?product_no=51','','https://beanwavestore.com/product/detail.html?product_no=52'],
+              'bean-antigua':['안티구아 SHB','https://beanwavestore.com/product/detail.html?product_no=54','','https://beanwavestore.com/product/detail.html?product_no=55'],
               'bean-decaf-antigua':['안티구아 디카페인','https://beanwavestore.com/product/detail.html?product_no=53','']
             }[row.getAttribute('aria-controls')];
             shop.href = selection ? selection[1] : 'https://beanwavestore.com';
-            shop.textContent = selection ? selection[0]+' · 쇼핑몰에서 보기' : '쇼핑몰에서 원두 보기';
+            const kilo = shelf.querySelector('.beans-foot .beans-kilo');
+            const large = selection && selection[3];
+            shop.textContent = selection ? selection[0]+(large ? ' 200g / 500g 보기' : ' · 쇼핑몰에서 보기') : '쇼핑몰에서 원두 보기';
+            kilo.hidden = !large;
+            if (large) {
+              kilo.href = large;
+              kilo.textContent = selection[0]+' 1kg 보기 (500g 두 봉)';
+            } else {
+              kilo.removeAttribute('href');
+              kilo.textContent = '';
+            }
             alt.href = selection && selection[2] ? selection[2] : 'https://smartstore.naver.com/beanwave';
             alt.textContent = selection && selection[2] ? selection[0]+' 200g · 스마트스토어에서 보기 ↗' : '스마트스토어에서 보기 ↗';
           }
